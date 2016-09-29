@@ -7,7 +7,10 @@ node-sass 淘宝镜像 npm install node-sass --save-dev --registry=https://regis
 --sass-binary-site=http://npm.taobao.org/mirrors/node-sass 这个才是node-sass镜像
 
 第一种方式：
-在 npmrc 文件里 加一行 SASS_BINARY_SITE=https://npm.taobao.org/mirrors/node-sass/
+在 npmrc 文件里 加一行 SASS_BINARY_SITE=https://npm.taobao.org/mirrors/node-sass/                
+如果没有 npmrc 文件，就在命令行里执行如下命令：                                                   
+npm config set SASS_BINARY_SITE https://npm.taobao.org/mirrors/node-sass/                             
+这样就会自动生成一个 有这行代码的 npmrc 文件
 
 第二种方式：
 设置SASS_BINARY_PATH环境变量 set SASS_BINARY_PATH=E:/win32-x64-46_binding.node 文件名根据自己下载的文件自行修改
